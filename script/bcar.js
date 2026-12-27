@@ -1,5 +1,5 @@
-const BCAR_Version = '0.7.10';
-const BCAR_Version_FIX = '-b';
+const BCAR_Version = '0.7.11';
+const BCAR_Version_FIX = '';
 
 const ICONS = Object.freeze({
   TAIL: "data:image/png;base64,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"
@@ -45,17 +45,16 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
   await waitFor(() => ServerIsConnected && ServerSocket);
   //end of do not touch
   const bcarSettingsKey = () => `bcarSettings.${Player?.AccountName}`;
-  const subcommands = ["animationbuttons", "animal", "animalhelp", "arousal", "arousalhelp", "changelog", "cat", "delete1", "delete2", "delete3", "dog", "ear1", "ear2", "eardelete", "eardelay", "earhelp", "earwiggle", "earwigglecount", "emotehelp", "emoteear", "emotetail", "expressionhelp", "expression", "fox", "female", "fly", "help", "human", "land", "load1", "load2", "load3", "lowerleft", "lowerright", "male", "misc", "mouse", "other", "profile1", "profile2", "profile3", "profilehelp", "reset", "save1", "save2", "save3", "settings", "status", "tail1", "tail2", "tailhelp", "taildelay", "taildelete", "tailwag", "tailwagcount", "timerhelp", "timer", "upperleft", "versions", "wing1", "wing2", "wingdelay", "wingdelete", "wingflapcount", "winghelp", "wingflap"];
+  const subcommands = ["animationbuttons", "animal", "animalhelp", "arousal", "arousalhelp", "changelog", "cat", "delete1", "delete2", "delete3", "dog", "ear1", "ear2", "eardelete", "eardelay", "earhelp", "earwiggle", "earwigglecount", "emotehelp", "emoteear", "emotetail", "expressionhelp", "expression", "fox", "female", "fly", "help", "human", "it", "land", "load1", "load2", "load3", "lowerleft", "lowerright", "male", "misc", "mouse", "other", "profile1", "profile2", "profile3", "profilehelp", "reset", "save1", "save2", "save3", "settings", "status", "tail1", "tail2", "tailhelp", "taildelay", "taildelete", "tailwag", "tailwagcount", "timerhelp", "timer", "upperleft", "versions", "wing1", "wing2", "wingdelay", "wingdelete", "wingflapcount", "winghelp", "wingflap"];
   const w = window;
   const BCAR_CHANGELOG =
     "BCAR+ v" + BCAR_Version + BCAR_Version_FIX +
+    "<br>- Wardrobe buttons are active again
+    "<br>- Wardrobe button now opens wardrobe from subpages and going back to the subpage once wardrobe is closed
+    "<br>- BCAR+ now uses the gender pronouns from the game
+    "<br>BCAR+ v0.7.10-b" +
     "<br>- saving to profile, then modifying your ear/tail properties ends up reflecting in the already saved one by <a href='https://github.com/tenjou-no-kitsune' target='_blank'>@enjō・天上の魚</a>" +
-    "<br>- fixed loading from profile, then modifying your ear/tail properties, which ends up changing the one saved in the profile by <a href='https://github.com/tenjou-no-kitsune' target='_blank'>@enjō・天上の魚</a>" +
-    "<br>BCAR+ v0.7.10" +
-    "<br>- Adapted tail wagging and ear wiggling to use Property by <a href='https://github.com/dDeepLb' target='_blank'>@dDeepLb</a>" +
-    "<br>- Improved safewordspecific command by <a href='https://github.com/dDeepLb' target='_blank'>@dDeepLb</a>" +
-    "<br>- Settings migrated to extension settings by <a href='https://github.com/dDeepLb' target='_blank'>@dDeepLb</a>"
-
+    "<br>- fixed loading from profile, then modifying your ear/tail properties, which ends up changing the one saved in the profile by <a href='https://github.com/tenjou-no-kitsune' target='_blank'>@enjō・天上の魚</a>" 
 
   function copy_object(o) {
     return JSON.parse(JSON.stringify(o));
@@ -71,6 +70,191 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
 
   BCARChatRoomMenuDraw();
   BCARChatRoomClick();
+  BCARWardrobeHooks();
+
+  let bcarWardrobeSession = null;
+
+  function BCARRemoveAllInputs() {
+    ElementRemove("bcar_ears_wiggleCount");
+    ElementRemove("bcar_ears_wiggleSpeed");
+    ElementRemove("bcar_tail_wagCount");
+    ElementRemove("bcar_tail_wagSpeed");
+    ElementRemove("bcar_wing_flapCount");
+    ElementRemove("bcar_wing_flapSpeed");
+    BCAREarsLoaded = false;
+    BCARTailLoaded = false;
+    BCARWingsLoaded = false;
+  }
+
+  function BCARWardrobeHooks() {
+    modApi.hookFunction("AppearanceLoad", 4, async (args, next) => {
+      await next(args);
+      if (!bcarWardrobeSession) return;
+      const group = AssetGroupGet(Player.AssetFamily, bcarWardrobeSession.groupName);
+      if (!group) {
+        bcarWardrobeSession = null;
+        return;
+      }
+      // Restrict the wardrobe to only the selected slot and open it directly in Cloth mode
+      CharacterAppearanceGroups = [group];
+      CharacterAppearanceSelectedGroup = group;
+      DialogInventoryBuild(Player, group, true, false);
+      AppearancePreviewBuild(Player, group, true);
+      CharacterAppearanceCloth = InventoryGet(Player, group.Name) ?? null;
+      CharacterAppearanceMode = "Cloth";
+      CharacterAppearanceMenuMode = "Cloth";
+      AppearanceMenuBuild(Player, group);
+    });
+
+    modApi.hookFunction("AppearanceMenuClick", 4, (args, next) => {
+      if (bcarWardrobeSession && CharacterAppearanceMode === "Cloth" && !DialogFocusItem && !Layering.IsActive()) {
+        const C = args[0];
+        const X = 2000 - AppearanceMenu.length * 117;
+        for (const [i, button] of AppearanceMenu.entries()) {
+          if (MouseXIn(X + 117 * i, 90)) {
+            if (button === "Accept") {
+              AppearanceExitSearchMode(C);
+              CharacterAppearanceReady(C);
+              return;
+            }
+            if (button === "Cancel") {
+              AppearanceExitSearchMode(C);
+              CharacterAppearanceExit(C);
+              return;
+            }
+            break;
+          }
+        }
+      }
+      return next(args);
+    });
+
+    modApi.hookFunction("AppearanceExit", 4, (args, next) => {
+      if (!bcarWardrobeSession) return next(args);
+      // Let nested views (extended item, layering, color picker) exit back to Cloth mode
+      if ((CharacterAppearanceMode === "Cloth" && DialogFocusItem) || Layering.IsActive() || CharacterAppearanceMode === "Color") {
+        return next(args);
+      }
+      // From Permissions mode, return to Cloth mode instead of the full category list
+      if (CharacterAppearanceMode === "Permissions") {
+        CharacterAppearanceMode = "Cloth";
+        AppearanceExitSearchMode(CharacterAppearanceSelection);
+        AppearanceMenuBuild(CharacterAppearanceSelection, CharacterAppearanceSelectedGroup);
+        return;
+      }
+      // Exiting the single-slot Cloth view cancels and returns to the originating BCAR subscreen
+      AppearanceExitSearchMode(CharacterAppearanceSelection);
+      CharacterAppearanceExit(CharacterAppearanceSelection);
+    });
+  }
+
+  function openBcarSlotWardrobe(groupName, returnSubscreen) {
+    const group = AssetGroupGet(Player.AssetFamily, groupName);
+    if (!group) {
+      PreferenceMessage = `Slot "${groupName}" not found`;
+      return;
+    }
+
+    BCARRemoveAllInputs();
+    PreferenceMessage = "";
+    bcarSettingsSave();
+
+    const savedInfoSheetReturnScreen = Array.isArray(InformationSheetReturnScreen)
+      ? [InformationSheetReturnScreen[0], InformationSheetReturnScreen[1]]
+      : ["Room", "MainHall"];
+    const inChatRoom = ServerPlayerIsInChatRoom();
+    if (inChatRoom) {
+      ChatRoomStatusUpdate("Wardrobe");
+    }
+
+    bcarWardrobeSession = {
+      groupName,
+      returnSubscreen,
+      savedInfoSheetReturnScreen,
+      inChatRoom,
+    };
+
+    CharacterAppearanceLoadCharacter(Player, (accepted) => {
+      closeBcarSlotWardrobe(accepted);
+    });
+  }
+
+  async function closeBcarSlotWardrobe(accepted) {
+    const session = bcarWardrobeSession;
+    bcarWardrobeSession = null;
+    if (!session) return;
+
+    if (session.inChatRoom) {
+      ChatRoomStatusUpdate(null);
+      if (accepted) {
+        ChatRoomCharacterUpdate(Player);
+      }
+    }
+
+    await PreferenceOpenSubscreen("Extensions");
+    InformationSheetReturnScreen = session.savedInfoSheetReturnScreen;
+    PreferenceSettings = session.returnSubscreen;
+    await PreferenceSubscreenExtensionsOpen("BCAR", session.savedInfoSheetReturnScreen);
+  }
+
+  // In-game pronoun helpers (backed by Bondage Club's "Pronouns" appearance group)
+  const BCAR_ENGLISH_PRONOUNS = {
+    SheHer: { Subject: "she", Object: "her", Possessive: "her", Self: "herself" },
+    HeHim: { Subject: "he", Object: "him", Possessive: "his", Self: "himself" },
+    TheyThem: { Subject: "they", Object: "them", Possessive: "their", Self: "themself" },
+    ItIt: { Subject: "it", Object: "it", Possessive: "its", Self: "itself" },
+  };
+
+  function getInGamePronounAssets() {
+    const group = AssetGroupGet(Player.AssetFamily, "Pronouns");
+    if (group?.Asset?.length) {
+      return group.Asset;
+    }
+    return [
+      { Name: "SheHer", Description: "She/Her" },
+      { Name: "HeHim", Description: "He/Him" },
+      { Name: "TheyThem", Description: "They/Them" },
+      { Name: "ItIt", Description: "It/Its" },
+    ];
+  }
+
+  function getPlayerPronounName() {
+    if (typeof Player?.GetPronouns === "function") {
+      return Player.GetPronouns();
+    }
+    return InventoryGet(Player, "Pronouns")?.Asset?.Name ?? "SheHer";
+  }
+
+  function getPlayerPronounLabel() {
+    if (typeof CharacterPronounDescription === "function") {
+      const desc = CharacterPronounDescription(Player);
+      if (desc) return desc;
+    }
+    const current = getPlayerPronounName();
+    return getInGamePronounAssets().find((a) => a.Name === current)?.Description ?? current;
+  }
+
+  function getPlayerPronoun(type, capitalized = false) {
+    const pronounName = getPlayerPronounName();
+    let value = BCAR_ENGLISH_PRONOUNS[pronounName]?.[type];
+    if (!value && typeof CharacterPronoun === "function") {
+      value = CharacterPronoun(Player, type, false);
+    }
+    value = value || "they";
+    return capitalized ? value.charAt(0).toUpperCase() + value.slice(1) : value.toLocaleLowerCase();
+  }
+
+  function setInGamePronouns(pronounAssetName) {
+    const asset = AssetGet(Player.AssetFamily, "Pronouns", pronounAssetName);
+    if (!asset) return false;
+    InventoryWear(Player, asset.Name, "Pronouns", undefined, undefined, undefined, undefined, false);
+    CharacterRefresh(Player, true);
+    if (ServerPlayerIsInChatRoom()) {
+      ChatRoomCharacterItemUpdate(Player, "Pronouns");
+    }
+    syncPronounCarousel();
+    return true;
+  }
 
   /**
     function BCARTriggerEarWiggleAction() {
@@ -108,7 +292,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                 { Tag: "Beep", Text: "msg" },
                 { Tag: "Biep", Text: "msg" },
                 { Tag: "Sonner", Text: "msg" },
-                { Tag: "msg", Text: CharacterNickname(Player) + " wiggles " + Player.BCAR.bcarSettings.genderDefault.capPossessive.toLocaleLowerCase() + " ears." }
+                { Tag: "msg", Text: CharacterNickname(Player) + " wiggles " + getPlayerPronoun("Possessive") + " ears." }
               ]
             });
             EarWiggle();
@@ -139,7 +323,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                 { Tag: "Beep", Text: "msg" },
                 { Tag: "Biep", Text: "msg" },
                 { Tag: "Sonner", Text: "msg" },
-                { Tag: "msg", Text: CharacterNickname(Player) + " wags " + Player.BCAR.bcarSettings.genderDefault.capPossessive.toLocaleLowerCase() + " tail." }
+                { Tag: "msg", Text: CharacterNickname(Player) + " wags " + getPlayerPronoun("Possessive") + " tail." }
               ]
             });
             TailWag();
@@ -163,7 +347,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                 { Tag: "Beep", Text: "msg" },
                 { Tag: "Biep", Text: "msg" },
                 { Tag: "Sonner", Text: "msg" },
-                { Tag: "msg", Text: CharacterNickname(Player) + " " + getWingVerb() + " " + Player.BCAR.bcarSettings.genderDefault.capPossessive.toLocaleLowerCase() + " wings." }
+                { Tag: "msg", Text: CharacterNickname(Player) + " " + getWingVerb() + " " + getPlayerPronoun("Possessive") + " wings." }
               ]
             });
             WingFlap();
@@ -806,12 +990,12 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
 
   function replace_template(text, source_name = '') {
     let result = text
-    result = result.replaceAll("%POSSESSIVE%", Player.BCAR.bcarSettings.genderDefault.capPossessive.toLocaleLowerCase())
-    result = result.replaceAll("%CAP_POSSESSIVE%", Player.BCAR.bcarSettings.genderDefault.capPossessive)
-    result = result.replaceAll("%PRONOUN%", Player.BCAR.bcarSettings.genderDefault.capPronoun.toLocaleLowerCase())
-    result = result.replaceAll("%CAP_PRONOUN%", Player.BCAR.bcarSettings.genderDefault.capPronoun)
-    result = result.replaceAll("%INTENSIVE%", Player.BCAR.bcarSettings.genderDefault.capIntensive.toLocaleLowerCase())
-    result = result.replaceAll("%CAP_INTENSIVE%", Player.BCAR.bcarSettings.genderDefault.capIntensive)
+    result = result.replaceAll("%POSSESSIVE%", getPlayerPronoun("Possessive", false))
+    result = result.replaceAll("%CAP_POSSESSIVE%", getPlayerPronoun("Possessive", true))
+    result = result.replaceAll("%PRONOUN%", getPlayerPronoun("Subject", false))
+    result = result.replaceAll("%CAP_PRONOUN%", getPlayerPronoun("Subject", true))
+    result = result.replaceAll("%INTENSIVE%", getPlayerPronoun("Object", false))
+    result = result.replaceAll("%CAP_INTENSIVE%", getPlayerPronoun("Object", true))
     result = result.replaceAll("%NAME%", CharacterNickname(Player))
     result = result.replaceAll("%OPP_NAME%", source_name) // finally we can use the source name to make the substitution
 
@@ -1063,7 +1247,9 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
               <br>You can't fly because the ${preventingItem.Asset.Description} holds you down.
               </p>`.replaceAll('\n', ''), wt.info
       )
-      ServerSend("ChatRoomChat", { Content: "Beep", Type: "Action", Dictionary: [{ Tag: "Beep", Text: `${CharacterNickname(Player)} tried to fly while ${Player.BCAR.bcarSettings.genderDefault.capPronoun.toLocaleLowerCase()} is held down by a ${preventingItem.Asset.Description}.` }] });
+      const subjectPronoun = getPlayerPronoun("Subject");
+      const verb = subjectPronoun === "they" ? "are" : "is";
+      ServerSend("ChatRoomChat", { Content: "Beep", Type: "Action", Dictionary: [{ Tag: "Beep", Text: `${CharacterNickname(Player)} tried to fly while ${subjectPronoun} ${verb} held down by a ${preventingItem.Asset.Description}.` }] });
       return false;
     } else {
       Fly();
@@ -1104,7 +1290,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
   function StopLeaving(reason) {
     if (ChatRoomSlowtimer != 0) {
       ChatRoomMessageProcessHidden({ Content: "SlowStop" }, Player);
-      const pronoun = Player.BCAR.bcarSettings.genderDefault.capPossessive.toLocaleLowerCase();
+      const pronoun = getPlayerPronoun("Possessive");
       ServerSend("ChatRoomChat", { Content: "Beep", Type: "Action", Dictionary: [{ Tag: "Beep", Text: `${CharacterNickname(Player)} was stopped from leaving by ${pronoun} ${reason}.` }] });
     }
   }
@@ -1359,16 +1545,6 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     }
   }
 
-  function migrate_gender() {
-    const gd = Player.BCAR.bcarSettings.genderDefault
-    if (gd.pronoun || gd.intensive || gd.possessive) {
-      CommandGenderToggle([gd.gender.toLowerCase()]); // this will set correct values, deletes will delete old values
-      delete gd.pronoun; // this deletes Player.BCAR.bcarSettings.genderDefault.pronoun
-      delete gd.intensive;
-      delete gd.possessive;
-    }
-  }
-
   function migrateSettings() {
     const online_settings = Player.OnlineSettings.BCAR?.bcarSettings;
     if (online_settings) {
@@ -1441,12 +1617,6 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
         "wingsState2": "Default",
         "wingsDescription1": "None", //Output for the status page
         "wingsDescription2": "None",
-      },
-      genderDefault: {
-        "capPronoun": "They", //Capitalized Pronoun (He, She, They)
-        "capIntensive": "Them", //Capitalized Intensive (Him, Her, Them)
-        "capPossessive": "Their", //Capitalized Possessive (His, Her, Their)
-        "gender": "Non-Binary", //Output for the status page
       },
       profile1Saved: false,
       profile1: {
@@ -1620,7 +1790,6 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     //settings.version = BCAR_Settings_Version;
     Player.BCAR.bcarSettings = settings;
 
-    migrate_gender();
     delete Player.BCAR.bcarSettings.asleep
     bcarSettingsSave();
   }
@@ -2673,90 +2842,31 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
   }
 
   function CommandGenderToggle(argsList, showMessage = true) {
-    const cmd = argsList[0];
-    const s = Player?.BCAR?.bcarSettings;
-    switch (cmd) {
-      case 'male':
-        s.genderDefault.gender = "Male";
-        s.genderDefault.capPronoun = "He";
-        s.genderDefault.capIntensive = "Him";
-        s.genderDefault.capPossessive = "His";
-        if (showMessage) {
-          ChatRoomSendLocal(
-            `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
-                    <br>The reactions refer to ${CharacterNickname(Player)} as "he" now!
-                    </p>`.replaceAll('\n', ''), wt.info
-          );
-        }
-        break;
-      case 'female':
-        s.genderDefault.gender = "Female";
-        s.genderDefault.capPronoun = "She";
-        s.genderDefault.capIntensive = "Her";
-        s.genderDefault.capPossessive = "Her";
-        if (showMessage) {
-          ChatRoomSendLocal(
-            `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
-                    <br>The reactions refer to ${CharacterNickname(Player)} as "she" now!
-                    </p>`.replaceAll('\n', ''), wt.info
-          );
-        }
-        break;
-      case 'other':
-        s.genderDefault.gender = "Non-Binary";
-        s.genderDefault.capPronoun = "They";
-        s.genderDefault.capIntensive = "Them";
-        s.genderDefault.capPossessive = "Their";
-        if (showMessage) {
-          ChatRoomSendLocal(
-            `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
-                    <br>The reactions refer to ${CharacterNickname(Player)} as "they" now!
-                    </p>`.replaceAll('\n', ''), wt.info
-          );
-        }
-    }
-    /*let toggle = argsList[0];
+    const raw = (argsList[0] || "").trim();
+    if (!raw) return;
+    const cmd = raw.toLocaleLowerCase();
+    const aliasMap = {
+      male: "HeHim",
+      hehim: "HeHim",
+      female: "SheHer",
+      sheher: "SheHer",
+      other: "TheyThem",
+      theythem: "TheyThem",
+      it: "ItIt",
+      itit: "ItIt",
+    };
 
-    if (toggle === "male") {
-        Player.BCAR.bcarSettings.genderDefault.gender = "Male";
-        Player.BCAR.bcarSettings.genderDefault.capPronoun = "He";
-        Player.BCAR.bcarSettings.genderDefault.capIntensive = "Him";
-        Player.BCAR.bcarSettings.genderDefault.capPossessive = "His";
-        if (showMessage){
-            ChatRoomSendLocal(
-            `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
-            <br>The reactions refer to ${CharacterNickname(Player)} as "he" now!
-            </p>`.replaceAll('\n', ''), wt.info
-            );
-        }
+    const pronounAssets = getInGamePronounAssets();
+    const targetName = aliasMap[cmd] || pronounAssets.find((a) => a.Name.toLocaleLowerCase() === cmd)?.Name;
+    if (!targetName) return;
+
+    if (setInGamePronouns(targetName) && showMessage) {
+      ChatRoomSendLocal(
+        `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
+                <br>In-game pronouns for ${CharacterNickname(Player)} are now set to "${getPlayerPronounLabel()}"!
+                </p>`.replaceAll('\n', ''), wt.info
+      );
     }
-    else if (toggle === "female") {
-        Player.BCAR.bcarSettings.genderDefault.gender = "Female";
-        Player.BCAR.bcarSettings.genderDefault.capPronoun = "She";
-        Player.BCAR.bcarSettings.genderDefault.capIntensive = "Her";
-        Player.BCAR.bcarSettings.genderDefault.capPossessive = "Her";
-        if (showMessage){
-            ChatRoomSendLocal(
-            `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
-            <br>The reactions refer to ${CharacterNickname(Player)} as "she" now!
-            </p>`.replaceAll('\n', ''), wt.info
-            );
-        }
-    }
-    else if (toggle === "other") {
-        Player.BCAR.bcarSettings.genderDefault.gender = "Non-Binary";
-        Player.BCAR.bcarSettings.genderDefault.capPronoun = "They";
-        Player.BCAR.bcarSettings.genderDefault.capIntensive = "Them";
-        Player.BCAR.bcarSettings.genderDefault.capPossessive = "Their";
-        if (showMessage){
-            ChatRoomSendLocal(
-            `<p style='background-color:#000452;color:#EEEEEE;'><b>Bondage Club Auto React +</b>
-            <br>The reactions refer to ${CharacterNickname(Player)} as "they" now!
-            </p>`.replaceAll('\n', ''), wt.info
-            );
-        }
-    } */
-    bcarSettingsSave();
   }
 
   function CommandOpenHelp(argsList) {
@@ -2778,9 +2888,10 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                 <br>/bcar winghelp - Opens wing instructions and commands page.
                 <br>/bcar misc - Opens the misc instructions and commands page.
                 <br>/bcar profilehelp - Opens profile instructions and commands page.
-                <br>/bcar male - Lets the reactions refer to ${CharacterNickname(Player)} as "he".
-                <br>/bcar female - Lets the reactions refer to ${CharacterNickname(Player)} as "she".
-                <br>/bcar other - Lets the reactions refer to ${CharacterNickname(Player)} as "they".
+                <br>/bcar male - Sets in-game pronouns to He/Him.
+                <br>/bcar female - Sets in-game pronouns to She/Her.
+                <br>/bcar other - Sets in-game pronouns to They/Them.
+                <br>/bcar it - Sets in-game pronouns to It/Its.
                 <br>/bcar reset - Resets the ears, tails and wings to the default settings.
                 <br>/bcar timerhelp - Opens timer instructions and commands page.
                 <br>/bcar versions - Shows you the version of BCAR+ you are using.
@@ -2845,7 +2956,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
                                <br>Secondary Wings: ${s?.wingsDefault?.wingsDescription2}
                                <br>Wing Flaps: ${s?.wingsDefault?.wingsCount}
                                <br>Wing Flap Delay: ${s?.wingsDefault?.wingsDelay}
-                               <br>Gender: ${s?.genderDefault?.gender}
+                               <br>Pronouns: ${getPlayerPronounLabel()}
                                <br>Arousal Manipulation: ${s?.arousalStatus}
                                <br>BCAR+ Expressions: ${s?.expressionsStatus}
                                <br>Animal: <span style="text-transform:capitalize">${s?.animal}</span>
@@ -3133,14 +3244,16 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
   const settings = {
     gender: {
       options: [
-        "male",
-        "female",
-        "other",
+        "SheHer",
+        "HeHim",
+        "TheyThem",
+        "ItIt",
       ],
       labels: [
-        "Male",
-        "Female",
-        "Non-Binary",
+        "She/Her",
+        "He/Him",
+        "They/Them",
+        "It/Its",
       ],
       selected: 0,
       x: 950,
@@ -3251,10 +3364,17 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     },
   };
 
+  function syncPronounCarousel() {
+    const assets = getInGamePronounAssets();
+    settings.gender.options = assets.map((a) => a.Name);
+    settings.gender.labels = assets.map((a) => a.Description || a.Name);
+    settings.init("gender", getPlayerPronounName());
+  }
+
   w.PreferenceSubscreenBCARSettingsLoad = function () {
     PreferenceSettings = 'Settings'
     console.log("BCAR+ Settings load");
-    settings.init("gender", Player.BCAR?.bcarSettings?.genderDefault?.gender);
+    syncPronounCarousel();
     settings.init("animal", Player.BCAR?.bcarSettings?.animal);
     settings.init("animationButtonsPosition", Player.BCAR?.bcarSettings?.animationButtonsPosition);
 
@@ -3393,9 +3513,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     if (MouseIn(500, getYPos(5), 400, 85)) LoadPreferencesSubscreen("Profiles");
     if (MouseIn(500, getYPos(6), 400, 85)) LoadPreferencesSubscreen("Reactions");
     if (settings.click("gender")) {
-      let showMessage = true
-      const argsListGender = [settings.value("gender")];
-      CommandGenderToggle(argsListGender, false);
+      setInGamePronouns(settings.value("gender"));
     };
     if (settings.click("animal")) {
       let showMessage = false
@@ -3419,6 +3537,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     run: () => PrefCall(PreferenceSettings, 'Run'),
     exit: () => PrefCall(PreferenceSettings, 'Exit'),
     click: () => PrefCall(PreferenceSettings, 'Click'),
+    unload: () => BCARRemoveAllInputs(),
   });
 
   // Common Preference Behavior
@@ -3563,11 +3682,12 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
         ],
       },
       { // 5
-        title: 'Gender Commands',
+        title: 'Pronoun Commands',
         lines: [
-          '/bcar male - Lets the reactions refer to the Player as "he".',
-          '/bcar female - Lets the reactions refer to the Player as "she".',
-          '/bcar other - Lets the reactions refer to the Player as "they".',
+          '/bcar male - Sets in-game pronouns to He/Him.',
+          '/bcar female - Sets in-game pronouns to She/Her.',
+          '/bcar other - Sets in-game pronouns to They/Them.',
+          '/bcar it - Sets in-game pronouns to It/Its.',
         ],
       },
       { // 6
@@ -3845,7 +3965,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     DrawButton(500 + 350, getYPos(6) - 32, 200, 64, "Test", "White", undefined, "Test Ear Wiggles", true);
 
     // Open Wardrobe
-    DrawButton(1815, 750, 90, 90, "", "Gray", "Icons/Wardrobe.png", "Open Wardrobe", true)
+    DrawButton(1815, 750, 90, 90, "", "White", "Icons/Wardrobe.png", "Open Ears Wardrobe");
 
     if (PreferenceMessage != "")
       DrawText(PreferenceMessage, 1000, 125, "Red", "Black");
@@ -3919,17 +4039,10 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
       }
     }
     // Open Ear Wardrobe
-    /*if (MouseIn(1815, 750, 90, 90)){
-        // InputsHide();
-        PreferenceExit();
-        PreferenceSubscreen = "BCAREars"; // keep the settings subpage
-        ChatRoomAppearanceLoadCharacter(Player);
-        Player.FocusGroup = AssetGroup.find(g => g.Name === 'HairAccessory2');
-        DialogInventoryBuild(Player, true, false);
-        AppearancePreviewBuild(Player, true);
-        CharacterAppearanceCloth = InventoryGet(Player, Player.FocusGroup.Name);
-        CharacterAppearanceMode = "Cloth";
-    }*/
+    if (MouseIn(1815, 750, 90, 90)) {
+      openBcarSlotWardrobe("HairAccessory2", "Ears");
+      return;
+    }
   }
 
   // TAIL MENU
@@ -4052,7 +4165,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     DrawButton(500 + 350, getYPos(6) - 32, 200, 64, "Test", "White", undefined, "Test Tail Wags", true);
 
     // Open Wardrobe
-    DrawButton(1815, 750, 90, 90, "", "Gray", "Icons/Wardrobe.png")
+    DrawButton(1815, 750, 90, 90, "", "White", "Icons/Wardrobe.png", "Open Tail Wardrobe");
 
     if (PreferenceMessage != "")
       DrawText(PreferenceMessage, 1000, 125, "Red", "Black");
@@ -4121,18 +4234,10 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
       }
     }
     // Open Tail Wardrobe
-    /*if (MouseIn(1815, 750, 90, 90)){
-        //InputsHide();
-        PreferenceExit();
-        PreferenceSubscreen = "BCARTail"; // keep the settings subpage
-        ChatRoomAppearanceLoadCharacter(Player);
-        Player.FocusGroup = AssetGroup.find(g => g.Name === 'TailStraps');
-        DialogInventoryBuild(Player, true, false);
-        AppearancePreviewBuild(Player, true);
-        CharacterAppearanceCloth = InventoryGet(Player, Player.FocusGroup.Name);
-        CharacterAppearanceMode = "Cloth";
-        ChatRoomClearAllElements();
-    }*/
+    if (MouseIn(1815, 750, 90, 90)) {
+      openBcarSlotWardrobe("TailStraps", "Tail");
+      return;
+    }
   }
 
   // WINGS MENU
@@ -4255,7 +4360,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
     DrawButton(500 + 350, getYPos(6) - 32, 200, 64, "Test", "White", undefined, "Test Wing Flaps", true);
 
     // Open Wardrobe
-    DrawButton(1815, 750, 90, 90, "", "Gray", "Icons/Wardrobe.png")
+    DrawButton(1815, 750, 90, 90, "", "White", "Icons/Wardrobe.png", "Open Wings Wardrobe");
 
     if (PreferenceMessage != "")
       DrawText(PreferenceMessage, 1000, 125, "Red", "Black");
@@ -4325,18 +4430,10 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
       }
     }
     // Open Wing Wardrobe
-    /*if (MouseIn(1815, 750, 90, 90)){
-        // InputsHide();
-        PreferenceExit();
-        PreferenceSubscreen = "BCARWings"; // keep the settings subpage
-        ChatRoomAppearanceLoadCharacter(Player);
-        Player.FocusGroup = AssetGroup.find(g => g.Name === 'Wings');
-        DialogInventoryBuild(Player, true, false);
-        AppearancePreviewBuild(Player, true);
-        CharacterAppearanceCloth = InventoryGet(Player, Player.FocusGroup.Name);
-        CharacterAppearanceMode = "Cloth";
-
-    }*/
+    if (MouseIn(1815, 750, 90, 90)) {
+      openBcarSlotWardrobe("Wings", "Wings");
+      return;
+    }
   }
 
   // MISCELLANEOUS MENU
@@ -4973,6 +5070,3 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
 
   //console.log("End of script")
 })();
-
-
-
