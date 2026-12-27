@@ -49,9 +49,9 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
   const w = window;
   const BCAR_CHANGELOG =
     "BCAR+ v" + BCAR_Version + BCAR_Version_FIX +
-    "<br>- Wardrobe buttons are active again
-    "<br>- Wardrobe button now opens wardrobe from subpages and going back to the subpage once wardrobe is closed
-    "<br>- BCAR+ now uses the gender pronouns from the game
+    "<br>- Wardrobe buttons are active again" +
+    "<br>- Wardrobe button now opens wardrobe from subpages and going back to the subpage once wardrobe is closed" +
+    "<br>- BCAR+ now uses the gender pronouns from the game" +
     "<br>BCAR+ v0.7.10-b" +
     "<br>- saving to profile, then modifying your ear/tail properties ends up reflecting in the already saved one by <a href='https://github.com/tenjou-no-kitsune' target='_blank'>@enjō・天上の魚</a>" +
     "<br>- fixed loading from profile, then modifying your ear/tail properties, which ends up changing the one saved in the profile by <a href='https://github.com/tenjou-no-kitsune' target='_blank'>@enjō・天上の魚</a>" 
