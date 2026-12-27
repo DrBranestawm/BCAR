@@ -1,5 +1,13 @@
 # BCAR+ Changelog
 
+## [v0.7.11](https://github.com/DrBranestawm/BCAR/releases/edit/v0.7.11)
+### What's Changed
+*  Wardrobe buttons are active again
+*  Wardrobe button now opens wardrobe from subpages and going back to the subpage once wardrobe is closed
+*  BCAR+ now uses the gender pronouns from the game
+
+**Full Changelog**: [0.7.10...0.7.11](https://github.com/DrBranestawm/BCAR/compare/0.7.10...0.7.11) 
+
 ## [v0.7.10](https://github.com/DrBranestawm/BCAR/releases/edit/v0.7.10)
 ### What's Changed
 
