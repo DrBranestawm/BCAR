@@ -1158,7 +1158,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
       for (let i = 0; i < numberWiggles; i++) {
         setTimeout(function () {
           const ears = InventoryWear(Player, earsVariations[i % earsVariations.length], "HairAccessory2", earsColor[i % earsColor.length], undefined, undefined, undefined, false);
-          if (ears) ears.Property = earsProperties[i % earsProperties.length];
+          if (ears) ears.Property = earsProperties[i % earsProperties.length] ?? {};
           CharacterRefresh(Player, false);
           ChatRoomCharacterItemUpdate(Player, "HairAccessory2");
         }, i * delay);
@@ -1176,7 +1176,7 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
       for (let i = 0; i < numberWags; i++) {
         setTimeout(function () {
           const tail = InventoryWear(Player, tailsVariations[i % tailsVariations.length], "TailStraps", tailsColor[i % tailsColor.length], undefined, undefined, undefined, false);
-          if (tail) tail.Property = tailsProperties[i % tailsProperties.length];
+          if (tail) tail.Property = tailsProperties[i % tailsProperties.length] ?? {};
           CharacterRefresh(Player, false);
           ChatRoomCharacterItemUpdate(Player, "TailStraps");
         }, i * delay);
@@ -2384,13 +2384,13 @@ var bcModSDK = function () { "use strict"; const o = "1.2.0"; function e(o) { al
         } // the loop ends here
         if (Player?.BCAR?.bcarSettings?.earsDefault?.ears1) {
           const ears = InventoryWear(Player, profile?.earsDefault?.ears1, "HairAccessory2", profile?.earsDefault?.earsColor1);
-          ears.Property = structuredClone(profile?.earsDefault?.earsProperty1);
+          ears.Property = structuredClone(profile?.earsDefault?.earsProperty1) ?? {};
         } else {
           InventoryRemove(Player, "HairAccessory2");
         }
         if (Player?.BCAR?.bcarSettings?.tailsDefault?.tails1) {
           const tail = InventoryWear(Player, profile?.tailsDefault?.tails1, "TailStraps", profile?.tailsDefault?.tailsColor1);
-          tail.Property = structuredClone(profile?.tailsDefault?.tailsProperty1);
+          tail.Property = structuredClone(profile?.tailsDefault?.tailsProperty1) ?? {};
         } else {
           InventoryRemove(Player, "TailStraps");
         }
